@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    opacity: 0.5;
+    color: seashell;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    border-bottom: 1px solid seashell;
+    height: 69px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0px 20px;
+    z-index: 0;
+    background-color: black;
+    text-align: center;
+}
+
+header img {
+    height: 50px;
+}
+
+.navigation a {
+    color: inherit;
+}
+
+/* main section */
+
+main {
+    background: url("https://content.codecademy.com/courses/freelance-1/unit-4/img-mission-background.jpg?_gl=1*14vu8qk*_gcl_au*MTA1MjA4Mjk1OS4xNzQxNjg2NDA4*_ga*ODA3MDAzNTMyOC4xNzQxNjg2NDQ1*_ga_3LRZM6TM9L*MTc0MzE1ODAwNy42Ni4xLjE3NDMxNTgxMDIuMC4wLjA.");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    display: flex;
+    align-items: center;
+}
+
+.main-text {
+    background: black;
+    width: 100%;
+}
+
+.main-text * {
+    margin: 10px 0;
+}
+
+.tea-of-the-month {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    text-align: center;
+}
+
+.tea-imgs {
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.tea-imgs img {
+    width: 300px;
+    height: 200px;
+    margin: 10px 10px;
+}
+
+.tea-of-the-month h2, .tea-of-the-month h4 {
+    margin: 10px 0;
+}
+
+.locations {
+    background: url("https://content.codecademy.com/courses/freelance-1/unit-4/img-locations-background.jpg?_gl=1*90kw3o*_gcl_au*MTA1MjA4Mjk1OS4xNzQxNjg2NDA4*_ga*ODA3MDAzNTMyOC4xNzQxNjg2NDQ1*_ga_3LRZM6TM9L*MTc0MzE1ODAwNy42Ni4xLjE3NDMxNTgxMDIuMC4wLjA.");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 500px;
+    max-width: 1000px;
+    padding: 50px 20px;
+    margin-bottom: -15px;
+}
+
+.locations h2 {
+    margin-top: 50px;
+    margin-bottom: -25px;
+}
+
+.addresses {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.address1 {
+    background: black;
+    margin-right: 40px;
+    margin-left: 50px;
+    height: 210px;
+    width: 300px;
+}
+
+.address2 {
+    background: black;
+    margin-right: 40px;
+    height: 210px;
+    width: 300px;
+}
+
+.address3 {
+    background: black;
+    margin-right: 50px;
+    height: 210px;
+    width: 300px;
+}
+
+.addresses h3, .addresses p {
+    margin: 20px 10px;
+}
+
+.addresses p {
+    font-size: 19px;
+}
+
+.footer-text h1, .footer-text h4 {
+    margin: 40px;
+}
+footer .copyright {
+    text-align: left;
+    margin-left: -350px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
